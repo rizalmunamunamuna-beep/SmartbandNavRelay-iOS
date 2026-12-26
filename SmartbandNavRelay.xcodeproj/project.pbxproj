@@ -1,0 +1,340 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C10000000000000000000001 /* SmartbandNavRelayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* SmartbandNavRelayApp.swift */; };
+		C10000000000000000000002 /* NavModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* NavModels.swift */; };
+		C10000000000000000000003 /* PrefsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000003 /* PrefsManager.swift */; };
+		C10000000000000000000004 /* NavigationParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* NavigationParser.swift */; };
+		C10000000000000000000005 /* VoiceAnnouncer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* VoiceAnnouncer.swift */; };
+		C10000000000000000000006 /* NotificationForwarder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* NotificationForwarder.swift */; };
+		C10000000000000000000007 /* RelayEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* RelayEngine.swift */; };
+		C10000000000000000000008 /* MapNavigationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000008 /* MapNavigationManager.swift */; };
+		C10000000000000000000009 /* RelayNavigationIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000009 /* RelayNavigationIntent.swift */; };
+		C1000000000000000000000A /* RouteMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000A /* RouteMapView.swift */; };
+		C1000000000000000000000B /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000B /* MainView.swift */; };
+		C1000000000000000000000D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1000000000000000000000D /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1000000000000000000000C /* SmartbandNavRelay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmartbandNavRelay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000001 /* SmartbandNavRelayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartbandNavRelayApp.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* NavModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavModels.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* PrefsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrefsManager.swift; sourceTree = "<group>"; };
+		B10000000000000000000004 /* NavigationParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationParser.swift; sourceTree = "<group>"; };
+		B10000000000000000000005 /* VoiceAnnouncer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceAnnouncer.swift; sourceTree = "<group>"; };
+		B10000000000000000000006 /* NotificationForwarder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationForwarder.swift; sourceTree = "<group>"; };
+		B10000000000000000000007 /* RelayEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayEngine.swift; sourceTree = "<group>"; };
+		B10000000000000000000008 /* MapNavigationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapNavigationManager.swift; sourceTree = "<group>"; };
+		B10000000000000000000009 /* RelayNavigationIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayNavigationIntent.swift; sourceTree = "<group>"; };
+		B1000000000000000000000A /* RouteMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteMapView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000B /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		B1000000000000000000000C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B1000000000000000000000D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1000000000000000000000E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000003 /* SmartbandNavRelay */,
+				A1000000000000000000000A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1000000000000000000000A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000C /* SmartbandNavRelay.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000003 /* SmartbandNavRelay */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* SmartbandNavRelayApp.swift */,
+				A10000000000000000000004 /* Models */,
+				A10000000000000000000005 /* Core */,
+				A10000000000000000000006 /* Navigation */,
+				A10000000000000000000007 /* Intents */,
+				A10000000000000000000008 /* UI */,
+				A10000000000000000000009 /* Resources */,
+				B1000000000000000000000C /* Info.plist */,
+			);
+			path = SmartbandNavRelay;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000002 /* NavModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000005 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000003 /* PrefsManager.swift */,
+				B10000000000000000000004 /* NavigationParser.swift */,
+				B10000000000000000000005 /* VoiceAnnouncer.swift */,
+				B10000000000000000000006 /* NotificationForwarder.swift */,
+				B10000000000000000000007 /* RelayEngine.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000006 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000008 /* MapNavigationManager.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000007 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000009 /* RelayNavigationIntent.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000008 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000A /* RouteMapView.swift */,
+				B1000000000000000000000B /* MainView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000009 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B1000000000000000000000D /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1000000000000000000000B /* SmartbandNavRelay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000013 /* Build configuration list for PBXNativeTarget "SmartbandNavRelay" */;
+			buildPhases = (
+				A1000000000000000000000D /* Sources */,
+				A1000000000000000000000E /* Frameworks */,
+				A1000000000000000000000F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SmartbandNavRelay;
+			productName = SmartbandNavRelay;
+			productReference = A1000000000000000000000C /* SmartbandNavRelay.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A1000000000000000000000B = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000010 /* Build configuration list for PBXProject "SmartbandNavRelay" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = id;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				id,
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000002;
+			productRefGroup = A1000000000000000000000A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1000000000000000000000B /* SmartbandNavRelay */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1000000000000000000000F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C1000000000000000000000D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1000000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C10000000000000000000001 /* SmartbandNavRelayApp.swift in Sources */,
+				C10000000000000000000002 /* NavModels.swift in Sources */,
+				C10000000000000000000003 /* PrefsManager.swift in Sources */,
+				C10000000000000000000004 /* NavigationParser.swift in Sources */,
+				C10000000000000000000005 /* VoiceAnnouncer.swift in Sources */,
+				C10000000000000000000006 /* NotificationForwarder.swift in Sources */,
+				C10000000000000000000007 /* RelayEngine.swift in Sources */,
+				C10000000000000000000008 /* MapNavigationManager.swift in Sources */,
+				C10000000000000000000009 /* RelayNavigationIntent.swift in Sources */,
+				C1000000000000000000000A /* RouteMapView.swift in Sources */,
+				C1000000000000000000000B /* MainView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_LANGUAGE = id;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SmartbandNavRelay/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.navrelay;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000000000000000000015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_LANGUAGE = id;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SmartbandNavRelay/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.navrelay;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000010 /* Build configuration list for PBXProject "SmartbandNavRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000011 /* Debug */,
+				A10000000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000013 /* Build configuration list for PBXNativeTarget "SmartbandNavRelay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000014 /* Debug */,
+				A10000000000000000000015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000000000000000000001 /* Project object */;
+}
